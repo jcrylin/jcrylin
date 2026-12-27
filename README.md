@@ -5,7 +5,6 @@ Hello! My name is Jennifer Lin and I am an analyst and statistician from the USA
 - :classical_building: Graduated from Harvard's biostatistics M.S. program
 - :school: Graduated from College of William & Mary's computational & applied mathematics & statistics B.S. program
 - :books: Interested in machine learning (ML), artificial intelligence (AI), natural language processing (NLP), data science, statistics, modeling, simulations, and various other computer science topics
-- :star: Currently avaliable for hire
 
 
 # :computer: Programming Languages & Tools
